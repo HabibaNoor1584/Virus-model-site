@@ -265,14 +265,9 @@
       let key = null;
       if (e) {
         const r = dom.getBoundingClientRect();
-        const offs = e.pointerType === "mouse" ? [[0, 0]] : [[0, 0], [14, 0], [-14, 0], [0, 14], [0, -14]];
-        let hit = null;
-        for (const [dx, dy] of offs) {
-          mouse.set(((e.clientX + dx - r.left) / r.width) * 2 - 1, -((e.clientY + dy - r.top) / r.height) * 2 + 1);
-          ray.setFromCamera(mouse, camera);
-          hit = ray.intersectObjects(scene.children, true).find((h) => h.object.userData.k || h.object.userData.block);
-          if (hit && hit.object.userData.k) break;
-        }
+        mouse.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+        ray.setFromCamera(mouse, camera);
+        const hit = ray.intersectObjects(scene.children, true).find((h) => h.object.userData.k || h.object.userData.block);
         if (hit && hit.object.userData.k) { key = hit.object.userData.k; setGlow(hit.object); cb.onHover && cb.onHover(key, e.clientX - r.left, e.clientY - r.top); }
       }
       if (!key) { setGlow(null); cb.onHover && cb.onHover(null); }
@@ -281,8 +276,8 @@
     let down = null;
     dom.addEventListener("pointerdown", (e) => { down = [e.clientX, e.clientY]; tween = 0; probe(null); });
     dom.addEventListener("pointermove", (e) => { if (e.pointerType === "mouse" && e.buttons === 0) probe(e); });
-    dom.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") probe(null); });
-    dom.addEventListener("pointerup", (e) => { if (e.pointerType !== "mouse" && down && Math.hypot(e.clientX - down[0], e.clientY - down[1]) < 12) probe(e); });
+    dom.addEventListener("pointerleave", () => probe(null));
+    dom.addEventListener("pointerup", (e) => { if (e.pointerType !== "mouse" && down && Math.hypot(e.clientX - down[0], e.clientY - down[1]) < 6) probe(e); });
 
     if (window.ResizeObserver) new ResizeObserver(() => {
       const w = container.clientWidth, h = container.clientHeight;
