@@ -7,19 +7,16 @@ const CONFIG = {
     title: "Viral Entry Mechanisms",
     subtitle: "Three ways a virus gets into a cell. Pick a mechanism, press play, and hover over any part to see what it is.",
     about: "This website is the digital companion to our thermocol model of viral entry mechanisms. The physical model shows the three routes side by side. This page lets you rotate the model, play each animation and study each part.",
-    footer: "MS Healthcare Biotechnology, NUST. Course: [COURSE NAME]. Teacher: [TEACHER NAME]."
+    footer: "MS Healthcare Biotechnology (2026), NUST. Course: Molecular Virology. Teacher: Dr. Sobia Manzoor."
   },
 
-  team: ["Habiba Noor", "[Teammate 2]", "[Teammate 3]"],
+  team: ["Habiba Noor", "Ameena Shahab Abbasi", "Bushra Bibi"],
 
   references: [
     "ViralZone, SIB Swiss Institute of Bioinformatics: viralzone.expasy.org",
     "RCSB Protein Data Bank: rcsb.org",
     "[Add your textbook or paper here]"
   ],
-
-  /* video: use ONE. file: "assets/video/explanation.mp4"  or  youtube: "VIDEO_ID" */
-  video: { file: "", youtube: "" },
 
   /* Text shown when you hover over a part of the model */
   labels: {
