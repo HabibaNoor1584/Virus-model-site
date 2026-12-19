@@ -8,7 +8,7 @@ const CONFIG = {
     subtitle: "Three ways a virus gets into a cell: HIV, SARS-CoV-2 and adenovirus. Pick a virus, press play, and hover over any part to see what it is.",
     about: "This website is the digital companion to our thermocol model of viral entry mechanisms. The physical model shows three viruses and how each one gets its genome into the host cell. This page lets you rotate the model, play each animation and study each part.",
     keyDifference: "Key difference: HIV enters through plasma membrane fusion, SARS-CoV-2 can enter through endosomal membrane fusion, whereas adenovirus escapes by disrupting the endosomal membrane.",
-    footer: "MS Healthcare Biotechnology, NUST. Course: [COURSE NAME]. Teacher: [TEACHER NAME]."
+    footer: "MS Healthcare Biotechnology (2026), NUST. Course: Molecular Virology. Instructor: Dr. Sobia Manzoor."
   },
 
   team: ["Habiba Noor", "Ameena Shahab Abbasi", "Bushra Bibi"],
