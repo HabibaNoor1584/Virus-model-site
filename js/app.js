@@ -88,19 +88,4 @@
     $("stageInner").innerHTML = '<p style="color:#fff;padding:20px">The 3D view could not start in this browser. Try Chrome or Edge.</p>';
   }
   setView(3);
-
-  /* video */
-  const dlg = $("videoDialog");
-  $("videoBtn").addEventListener("click", () => {
-    const body = $("videoBody"); body.innerHTML = "";
-    const v = C.video || {};
-    if (v.file) { const el = document.createElement("video"); el.src = v.file; el.controls = true; el.autoplay = true; body.appendChild(el); }
-    else if (v.youtube) { const el = document.createElement("iframe"); el.src = "https://www.youtube.com/embed/" + v.youtube; el.allowFullscreen = true; el.title = "Explanation video"; body.appendChild(el); }
-    else body.innerHTML = "<h3>Video coming soon</h3><p>The explanation video has not been added yet.</p>";
-    dlg.showModal();
-  });
-  const closeVideo = () => { dlg.close(); $("videoBody").innerHTML = ""; };
-  $("closeVideo").addEventListener("click", closeVideo);
-  dlg.addEventListener("click", (e) => { if (e.target === dlg) closeVideo(); });
-  dlg.addEventListener("cancel", () => { $("videoBody").innerHTML = ""; });
 })();
