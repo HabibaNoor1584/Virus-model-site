@@ -11,12 +11,14 @@ const CONFIG = {
     footer: "MS Healthcare Biotechnology, NUST. Course: [COURSE NAME]. Teacher: [TEACHER NAME]."
   },
 
-  team: ["Habiba Noor", "[Teammate 2]", "[Teammate 3]"],
+  team: ["Habiba Noor", "Ameena Shahab Abbasi", "Bushra Bibi"],
 
   references: [
-    "ViralZone, SIB Swiss Institute of Bioinformatics: viralzone.expasy.org",
-    "Tang T, et al. Coronavirus membrane fusion mechanism offers a potential target for antiviral development. Antiviral Research. 2020;178:104792.",
-    "[Add your textbook or paper here]"
+     "ViralZone, SIB Swiss Institute of Bioinformatics: viralzone.expasy.org",
+     "Tang T, et al. Coronavirus membrane fusion mechanism offers a potential target for antiviral development. Antiviral Research. 2020;178:104792.",
+     "Wilen CB, Tilton JC, Doms RW. HIV: cell binding and entry. Cold Spring Harb Perspect Med. 2012;2(8):a006866. doi:10.1101/cshperspect.a006866",
+     "Jackson CB, Farzan M, Chen B, Choe H. Mechanisms of SARS-CoV-2 entry into cells. Nat Rev Mol Cell Biol. 2022;23(1):3-20. doi:10.1038/s41580-021-00418-x",
+     "Wiethoff CM, Wodrich H, Gerace L, Nemerow GR. Adenovirus protein VI mediates membrane disruption following capsid disassembly. J Virol. 2005;79(4):1992-2000."
   ],
 
   /* video: use ONE. file: "assets/video/explanation.mp4"  or  youtube: "VIDEO_ID" */
