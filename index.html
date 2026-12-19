@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viral Entry Mechanisms</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <h1 id="siteTitle">Viral Entry Mechanisms</h1>
+    <p id="siteSubtitle" class="sub"></p>
+    <nav aria-label="Sections">
+      <a href="#explore">Explore</a>
+      <a href="#lifecycle">Steps</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="explore" class="wrap">
+    <div class="tabs" id="mechTabs" role="group" aria-label="Choose a mechanism"></div>
+    <div class="stage" id="stage" aria-label="3D model of viral entry">
+      <div class="stage-inner" id="stageInner"></div>
+      <div class="tip" id="tip" hidden></div>
+      <div class="stage-hint" id="stageHint"></div>
+    </div>
+    <div class="stage-tools">
+      <button class="btn" id="playBtn" type="button">Play animation</button>
+      <input type="range" id="scrub" min="0" max="1000" value="0" aria-label="Animation progress">
+      <button class="btn ghost" id="resetBtn" type="button">Reset view</button>
+      <button class="btn ghost" id="videoBtn" type="button">Watch the explanation video</button>
+    </div>
+  </section>
+
+  <section id="lifecycle" class="wrap cycle" hidden>
+    <h2 id="mechTitle"></h2>
+    <div class="steps" id="steps" role="tablist" aria-label="Stages"></div>
+    <div class="step-card">
+      <h3 id="stageTitle"></h3>
+      <p id="stageText"></p>
+      <div class="step-nav">
+        <button class="btn ghost" id="prevStage" type="button">Previous stage</button>
+        <button class="btn" id="nextStage" type="button">Next stage</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="wrap about">
+    <h2>About this project</h2>
+    <p id="aboutText"></p>
+    <h3>Team</h3>
+    <ul class="team" id="team"></ul>
+    <h3>References</h3>
+    <ol class="refs" id="refs"></ol>
+  </section>
+</main>
+
+<footer class="foot"><div class="wrap" id="footer"></div></footer>
+
+<dialog id="videoDialog" aria-label="Explanation video">
+  <button class="close" id="closeVideo" type="button" aria-label="Close video">Close</button>
+  <div id="videoBody"></div>
+</dialog>
+
+<script src="js/lib/three.min.js"></script>
+<script src="js/lib/OrbitControls.js"></script>
+<script src="js/config.js"></script>
+<script src="js/model3d.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
